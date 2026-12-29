@@ -25,10 +25,26 @@ This repository contains my weekly projects completed during my Data Analytics I
 
 **Project Folder:** `Week-2-SQL-Analysis/`
 
+## Week 3 – Python & Data Wrangling
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn
+
+- Dataset exploration and inspection
+- Handling missing values
+- Removing duplicate records
+- Identifying and handling outliers
+- Filtering and manipulating data
+- Creating new columns
+- Data visualization
+
+**Project Folder:** `Week-3-Python-Data-Wrangling/`
+
 ## Technologies Used
 - Microsoft Excel
 - MySQL
 - SQL
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
 - Data Analysis and Visualization
 
 ## Purpose
